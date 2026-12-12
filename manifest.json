@@ -1,0 +1,21 @@
+{
+  "name": "Haruka Takoyaki Loyalty",
+  "short_name": "Haruka Loyalty",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff7e8",
+  "theme_color": "#b92720",
+  "icons": [
+    {
+      "src": "/Haruka_Loyalty_Icon_192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Haruka_Loyalty_Icon_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
